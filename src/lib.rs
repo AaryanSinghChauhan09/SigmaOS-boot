@@ -26,6 +26,18 @@ impl BootPhase {
             Self::Target => "target",
         }
     }
+
+    /// Parse a phase name (case-insensitive).
+    pub fn from_name(s: &str) -> Option<Self> {
+        match s.to_ascii_lowercase().as_str() {
+            "firmware" | "uefi" | "bios" => Some(Self::Firmware),
+            "bootloader" | "loader" | "grub" | "systemd-boot" => Some(Self::Bootloader),
+            "kernel" => Some(Self::Kernel),
+            "init" | "initramfs" | "initrd" => Some(Self::Init),
+            "target" | "multi-user" | "graphical" => Some(Self::Target),
+            _ => None,
+        }
+    }
 }
 
 /// Boot state.
@@ -100,6 +112,11 @@ impl BootTracker {
 
     pub fn total_duration_ms(&self) -> u64 {
         self.phases.iter().map(|(_, d)| d).sum()
+    }
+
+    /// Recorded `(phase, duration_ms)` entries in order.
+    pub fn phases(&self) -> &[(BootPhase, u64)] {
+        &self.phases
     }
 }
 
