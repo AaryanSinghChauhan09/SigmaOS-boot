@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-boot — boot-phase tracking CLI.
 //!
 //! Commands:

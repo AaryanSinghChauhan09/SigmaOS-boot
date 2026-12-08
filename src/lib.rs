@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-boot: boot-phase model for system startup.
 //!
 //! Real implementation: boot phases (firmware/UEFI, bootloader, kernel,
