@@ -22,17 +22,22 @@ fn fail(msg: impl std::fmt::Display) -> ExitCode {
     ExitCode::FAILURE
 }
 
-fn usage() -> ! {
-    eprintln!(
-        "usage: sigmaos-boot [--log PATH] <command>\n\
+const USAGE: &str = "usage: sigmaos-boot [--log PATH] <command>\n\
          \n\
          commands:\n\
          \x20 phases\n\
          \x20 record <phase> [duration-ms]\n\
          \x20 report\n\
-         \x20 status"
-    );
+         \x20 status";
+
+fn usage() -> ! {
+    eprintln!("{USAGE}");
     std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn log_path(args: &[String]) -> Result<(PathBuf, Vec<String>), ExitCode> {
@@ -113,7 +118,7 @@ fn state_name(s: BootState) -> String {
 fn main() -> ExitCode {
     let args: Vec<String> = std::env::args().skip(1).collect();
     if args.iter().any(|a| a == "--help" || a == "-h") {
-        usage();
+        help();
     }
     let (path, rest) = match log_path(&args) {
         Ok(v) => v,
