@@ -1,6 +1,6 @@
 ---
 name: sigmaos-boot-maintenance
-description: Maintain SigmaOS-boot (system): Boot protocol, image, and verified-boot primitives for SigmaOS.
+description: "Maintain SigmaOS-boot (system): Boot protocol, image, and verified-boot primitives for SigmaOS."
 ---
 
 # SigmaOS-boot Maintenance & Parity Skill
