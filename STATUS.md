@@ -70,3 +70,16 @@ SigmaOS ships two base tracks (Arch pacman / Debian trixie apt). This component'
       and GRUB/shim + TPM2 measured boot expectations on the Debian track.
 - [ ] Boot contract must state which artifacts the Debian ISO ships
       (shim/grub-efi-amd64-signed, systemd-boot) vs the Arch ISO.
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `Implemented`
+- **Next milestone:** Hardware and runtime integration
+- **Test evidence:** Compiles and passes AAA unit tests
+- Declared next milestone: Hardware and runtime integration
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
