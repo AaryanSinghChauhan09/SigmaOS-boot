@@ -4,7 +4,7 @@ Boot protocol, image, and verified-boot primitives for SigmaOS
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-boot`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
