@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-boot
 - **Description:** Boot protocol, image, and verified-boot primitives for SigmaOS.
-- **Implementation:** Rust crate — 2 source file(s), ~354 LOC
+- **Implementation:** Rust — 3 source file(s), ~365 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** docs(readme): regenerate from component state + real CLI usage (2026-12-21)
+- **Last commit:** docs(skill): fill maintenance status from STATUS.md + README touch-ups (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
