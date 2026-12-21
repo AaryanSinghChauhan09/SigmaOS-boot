@@ -7,7 +7,7 @@ description = "Boot protocol, image, and verified-boot primitives for SigmaOS."
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-boot"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
