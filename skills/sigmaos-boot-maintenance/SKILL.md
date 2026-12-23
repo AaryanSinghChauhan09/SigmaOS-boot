@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-boot` code, tests, manifests, or docu
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "sigmaos-boot" |
 | **Depends on** | "SigmaOS-system" |
 
 ## 2. Current Status
